@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GEN-D MUN | Generation Diplomacy Model United Nations</title>
+  <meta name="description" content="Apply to GEN-D MUN — Generation Diplomacy Model United Nations. Where The Next Generation Shapes Tomorrow.">
+  <meta name="theme-color" content="#060913">
+  <meta property="og:title" content="GEN-D MUN | Generation Diplomacy Model United Nations">
+  <meta property="og:description" content="Official delegate applications for GEN-D MUN.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#delegateForm">Skip to application form</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-orb orb-one"></span>
+    <span class="ambient-orb orb-two"></span>
+    <span class="ambient-grid"></span>
+  </div>
+
+  <header class="site-header" data-header>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="GEN-D MUN home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M14 30c5-2 7-8 10-16 3 8 5 14 10 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M15 23h18M17 17h14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".7"></path>
+          </svg>
+        </span>
+        <span class="brand-copy">GEN-D <strong>MUN</strong></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#apply">Apply</a>
+        <a href="#about">About</a>
+        <a href="#committees">Committees</a>
+        <a href="#conference">Information</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="#apply">Apply Now</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="application-hero" id="apply" aria-labelledby="hero-title">
+      <div class="container application-layout">
+        <div class="application-main">
+          <div class="hero-kicker reveal">
+            <span class="kicker-line"></span>
+            <span>Generation Diplomacy</span>
+          </div>
+
+          <div class="hero-copy reveal">
+            <p class="hero-brand">GEN-D MUN</p>
+            <h1 id="hero-title">Where The Next Generation Shapes Tomorrow</h1>
+            <p class="hero-intro">Welcome, future delegate. Begin your official GEN-D MUN application below and choose the committee where your voice will matter most.</p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="hero-action hero-action-primary" href="#delegateForm">Apply Below</a>
+              <a class="hero-action" href="#committees">Explore Committees</a>
+            </div>
+          </div>
+
+          <form class="application-panel reveal" id="delegateForm" novalidate>
+            <div id="formFields">
+              <div class="form-heading">
+                <div>
+                  <p class="eyebrow">Official Delegate Application</p>
+                  <h2>Secure your place at the table</h2>
+                </div>
+                <span class="review-badge">WhatsApp Review</span>
+              </div>
+
+              <div class="field-grid">
+                <div class="field field-wide">
+                  <label for="fullName">Full Name</label>
+                  <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Your full legal name" aria-describedby="fullName-error">
+                  <p class="field-error" id="fullName-error" data-error-for="fullName"></p>
+                </div>
+
+                <div class="field">
+                  <label for="age">Age</label>
+                  <input id="age" name="age" type="number" inputmode="numeric" min="1" max="99" autocomplete="off" placeholder="18" aria-describedby="age-error">
+                  <p class="field-error" id="age-error" data-error-for="age"></p>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-error">
+                  <p class="field-error" id="email-error" data-error-for="email"></p>
+                </div>
+
+                <div class="field">
+                  <label for="phone">Phone Number</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+212 6 00 00 00 00" aria-describedby="phone-error">
+                  <p class="field-error" id="phone-error" data-error-for="phone"></p>
+                </div>
+
+                <div class="field">
+                  <label for="city">City of Residence</label>
+                  <input id="city" name="city" type="text" autocomplete="address-level2" placeholder="Casablanca" aria-describedby="city-error">
+                  <p class="field-error" id="city-error" data-error-for="city"></p>
+                </div>
+
+                <div class="field field-wide">
+                  <label for="school">School / University</label>
+                  <input id="school" name="school" type="text" autocomplete="organization" placeholder="Your current school or university" aria-describedby="school-error">
+                  <p class="field-error" id="school-error" data-error-for="school"></p>
+                </div>
+
+                <fieldset class="choice-field field-wide" aria-describedby="previousExperience-error">
+                  <legend>Previous MUN Experience</legend>
+                  <div class="choice-row">
+                    <label class="choice-pill">
+                      <input type="radio" name="previousExperience" value="Yes">
+                      <span>Yes</span>
+                    </label>
+                    <label class="choice-pill">
+                      <input type="radio" name="previousExperience" value="No">
+                      <span>No</span>
+                    </label>
+                  </div>
+                  <p class="field-error" id="previousExperience-error" data-error-for="previousExperience"></p>
+                </fieldset>
+
+                <div class="field field-wide conditional-field" id="experienceWrap" hidden>
+                  <label for="experienceDetails">Experience Details</label>
+                  <textarea id="experienceDetails" name="experienceDetails" rows="4" placeholder="Briefly share committees, awards, conferences or training."></textarea>
+                  <p class="field-error" id="experienceDetails-error" data-error-for="experienceDetails"></p>
+                </div>
+
+                <div class="field field-wide">
+                  <label for="committee">Preferred Committee</label>
+                  <select id="committee" name="committee" aria-describedby="committee-error">
+                    <option value="">Select your committee</option>
+                    <option value="UN WOMEN — English">UN WOMEN — English</option>
+                    <option value="UNSC — English">UNSC — English</option>
+                    <option value="UNICEF — French">UNICEF — French</option>
+                    <option value="WHO — French">WHO — French</option>
+                    <option value="MPS — Darija">MPS — Darija</option>
+                  </select>
+                  <p class="field-error" id="committee-error" data-error-for="committee"></p>
+                </div>
+              </div>
+
+              <p class="submission-note">Submitting opens WhatsApp with your application pre-filled. You will review the message and press <strong>Send</strong> yourself.</p>
+
+              <div class="form-actions">
+                <button class="button-primary" type="submit">
+                  <span>Submit Application</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </button>
+                <p>No automatic delivery. Your final confirmation happens inside WhatsApp.</p>
+              </div>
+            </div>
+
+            <div class="success-panel" id="successPanel" hidden tabindex="-1" aria-labelledby="successTitle">
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="m15 24 6 6 12-13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </div>
+              <p class="eyebrow">Application Prepared</p>
+              <h2 id="successTitle">WhatsApp is ready for your review</h2>
+              <p class="success-copy">WhatsApp should open in a new tab with your application pre-filled. Review every detail and press <strong>Send</strong> to complete your submission. If it did not open, use the button below.</p>
+              <dl class="success-summary" id="successSummary"></dl>
+              <div class="message-preview">
+                <div class="message-preview-heading">
+                  <span>Message Preview</span>
+                  <span>Review before sending</span>
+                </div>
+                <pre id="messagePreview"></pre>
+              </div>
+              <div class="success-actions">
+                <a class="button-primary" id="whatsappLink" href="https://wa.me/212614751829" target="_blank" rel="noopener">
+                  <span>Open WhatsApp & Review</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </a>
+                <button class="button-secondary" id="editApplication" type="button">Review or Edit Application</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="application-visual reveal" aria-label="GEN-D MUN conference highlights">
+          <div class="visual-frame">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 160 160">
+                <circle cx="80" cy="80" r="61" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+                <ellipse cx="80" cy="80" rx="61" ry="23" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".7"></ellipse>
+                <path d="M20 72c17 14 31 14 60-10 29 24 43 24 60 10M31 109c19-11 36-15 49-49 13 34 30 38 49 49" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M40 55h80M35 80h90M40 105h80" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"></path>
+              </svg>
+            </div>
+            <div class="visual-caption">
+              <span>01 Generation</span>
+              <strong>Five committees.<br>Three languages.<br>One diplomatic stage.</strong>
+            </div>
+          </div>
+          <div class="visual-details">
+            <div><span>05</span><small>Official committees</small></div>
+            <div><span>03</span><small>Working languages</small></div>
+            <div><span>∞</span><small>Future impact</small></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About GEN-D</p>
+          <h2 id="aboutTitle">Diplomacy, practiced with purpose.</h2>
+          <p>GEN-D MUN — Generation Diplomacy Model United Nations — brings emerging leaders into the rooms where global questions are debated, negotiated and reimagined.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <span class="about-number">01</span>
+            <h3>Global Fluency</h3>
+            <p>Delegates engage across English, French and Darija while exploring international institutions, regional politics and humanitarian realities.</p>
+          </article>
+          <article class="about-card reveal">
+            <span class="about-number">02</span>
+            <h3>Civic Confidence</h3>
+            <p>Research, public speaking and negotiation transform informed opinions into clear, persuasive diplomatic positions.</p>
+          </article>
+          <article class="about-card reveal">
+            <span class="about-number">03</span>
+            <h3>Accountable Leadership</h3>
+            <p>Every committee asks delegates to balance ambition with evidence, empathy and responsibility for the communities represented.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="committees-section section-pad" id="committees" aria-labelledby="committeesTitle">
+      <div class="container">
+        <div class="section-heading section-heading-split reveal">
+          <div>
+            <p class="eyebrow">Official Committees</p>
+            <h2 id="committeesTitle">Choose your arena.</h2>
+          </div>
+          <p>Five focused councils. Five urgent conversations. Select a committee to view its official agenda and begin your application.</p>
+        </div>
+
+        <div class="committees-grid">
+          <article class="committee-card card-women reveal">
+            <div class="committee-art art-women" data-symbol="W" aria-hidden="true"></div>
+            <div class="committee-body">
+              <div class="committee-meta"><span>UN WOMEN</span><span>English</span></div>
+              <h3>Beyond Tradition: Addressing the Institutionalization of Gender Inequality Through Patriarchal Structures and Discriminatory Cultural Norms.</h3>
+              <p>Confront the systems that normalize inequality and defend inclusive, durable paths to equal participation.</p>
+              <button class="text-button" type="button" data-open-committee="women">View committee brief</button>
+            </div>
+          </article>
+
+          <article class="committee-card card-unsc reveal">
+            <div class="committee-art art-unsc" data-symbol="S" aria-hidden="true"></div>
+            <div class="committee-body">
+              <div class="committee-meta"><span>UNSC</span><span>English</span></div>
+              <h3>The Hormuz Flashpoint: Iran, Israel and the Threat of a Wider Middle Eastern War.</h3>
+              <p>Navigate a high-stakes regional crisis where diplomacy, deterrence and de-escalation collide.</p>
+              <button class="text-button" type="button" data-open-committee="unsc">View committee brief</button>
+            </div>
+          </article>
+
+          <article class="committee-card card-unicef reveal">
+            <div class="committee-art art-unicef" data-symbol="U" aria-hidden="true"></div>
+            <div class="committee-body">
+              <div class="committee-meta"><span>UNICEF</span><span>French</span></div>
+              <h3>Génération sacrifiée : protéger les enfants face aux conflits armés, aux déplacements forcés et aux crises humanitaires.</h3>
+              <p>Place child protection at the center of humanitarian action and international responsibility.</p>
+              <button class="text-button" type="button" data-open-committee="unicef">View committee brief</button>
+            </div>
+          </article>
+
+          <article class="committee-card card-who reveal">
+            <div class="committee-art art-who" data-symbol="H" aria-hidden="true"></div>
+            <div class="committee-body">
+              <div class="committee-meta"><span>WHO</span><span>French</span></div>
+              <h3>Survivre sous les bombes : l’effondrement des systèmes de santé à Gaza, au Soudan et dans les zones de conflit.</h3>
+              <p>Examine how conflict dismantles healthcare systems and what protection must look like under pressure.</p>
+              <button class="text-button" type="button" data-open-committee="who">View committee brief</button>
+            </div>
+          </article>
+
+          <article class="committee-card card-mps reveal">
+            <div class="committee-art art-mps" data-symbol="M" aria-hidden="true"></div>
+            <div class="committee-body">
+              <div class="committee-meta"><span>MPS</span><span>Darija</span></div>
+              <h3>The 2030 World Cup: Should Public Money Finance Morocco’s Global Ambitions While Essential Public Services Remain Under Pressure?</h3>
+              <p>Examining public spending, infrastructure priorities and government accountability.</p>
+              <button class="text-button" type="button" data-open-committee="mps">View committee brief</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="conference-section section-pad" id="conference" aria-labelledby="conferenceTitle">
+      <div class="container conference-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Conference Information</p>
+          <h2 id="conferenceTitle">Everything begins with an application.</h2>
+          <p>GEN-D MUN is designed as a focused, delegate-centered diplomatic experience with five official committees and multilingual participation.</p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card reveal">
+            <span>Applications</span>
+            <strong>One preferred committee</strong>
+            <p>Select the council that best matches your interests, language and preparation.</p>
+          </article>
+          <article class="info-card reveal">
+            <span>Review</span>
+            <strong>WhatsApp confirmation</strong>
+            <p>Your application is formatted for WhatsApp so you can review and send it directly.</p>
+          </article>
+          <article class="info-card reveal">
+            <span>Languages</span>
+            <strong>EN · FR · Darija</strong>
+            <p>Committees span three working languages, reflecting GEN-D’s international outlook.</p>
+          </article>
+        </div>
+
+        <div class="faq-panel reveal" aria-label="Application questions">
+          <h3>Application Questions</h3>
+          <details>
+            <summary>Is my application sent automatically?</summary>
+            <p>No. After submission, WhatsApp opens with your application pre-filled. You must review the message and press Send.</p>
+          </details>
+          <details>
+            <summary>Can I change my preferred committee?</summary>
+            <p>Yes. Return to the application form, choose another committee and submit the corrected application through WhatsApp.</p>
+          </details>
+          <details>
+            <summary>What if WhatsApp does not open?</summary>
+            <p>Use the “Open WhatsApp & Review” button on the success screen. You can also contact the organizing team at +212 6 14 75 18 29.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="GEN-D MUN home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M14 30c5-2 7-8 10-16 3 8 5 14 10 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15 23h18M17 17h14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".7"></path></svg>
+          </span>
+          <span class="brand-copy">GEN-D <strong>MUN</strong></span>
+        </a>
+        <p>Generation Diplomacy Model United Nations — where the next generation shapes tomorrow.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3>Navigate</h3>
+        <a href="#apply">Apply</a>
+        <a href="#about">About</a>
+        <a href="#committees">Committees</a>
+        <a href="#conference">Information</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>For applications and conference updates, contact the organizing team on WhatsApp.</p>
+        <a class="footer-whatsapp" href="https://wa.me/212614751829" target="_blank" rel="noopener" aria-label="Contact GEN-D MUN on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.52 15.05L2 22l5.1-1.34A9.9 9.9 0 1 0 12 2Zm0 1.8a8.1 8.1 0 1 1-4.13 15.08l-.3-.18-3.02.79.8-2.95-.2-.31A8.1 8.1 0 0 1 12 3.8Zm-3.1 4.05c-.18 0-.47.07-.72.34-.24.27-.94.92-.94 2.24s.96 2.59 1.1 2.77c.13.18 1.88 3.01 4.65 4.1 2.3.9 2.77.72 3.27.68.5-.05 1.62-.66 1.85-1.3.23-.65.23-1.2.16-1.31-.06-.12-.24-.19-.5-.33-.27-.13-1.62-.8-1.87-.89-.25-.09-.43-.13-.61.14-.18.27-.7.88-.85 1.06-.16.18-.31.2-.58.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.33-1.59-1.49-1.86-.15-.27-.02-.42.12-.55.12-.12.27-.31.41-.47.14-.15.18-.27.27-.45.09-.18.05-.34-.02-.47-.07-.14-.6-1.47-.83-2.01-.22-.53-.44-.46-.61-.47l-.69-.02Z" fill="currentColor"></path></svg>
+          +212 6 14 75 18 29
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 GEN-D MUN. All rights reserved.</span>
+      <span>Generation Diplomacy</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/212614751829?text=Hello%20GEN-D%20MUN%2C%20I%20would%20like%20more%20information%20about%20the%20conference." target="_blank" rel="noopener" aria-label="Chat with GEN-D MUN on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.52 15.05L2 22l5.1-1.34A9.9 9.9 0 1 0 12 2Zm0 1.8a8.1 8.1 0 1 1-4.13 15.08l-.3-.18-3.02.79.8-2.95-.2-.31A8.1 8.1 0 0 1 12 3.8Zm-3.1 4.05c-.18 0-.47.07-.72.34-.24.27-.94.92-.94 2.24s.96 2.59 1.1 2.77c.13.18 1.88 3.01 4.65 4.1 2.3.9 2.77.72 3.27.68.5-.05 1.62-.66 1.85-1.3.23-.65.23-1.2.16-1.31-.06-.12-.24-.19-.5-.33-.27-.13-1.62-.8-1.87-.89-.25-.09-.43-.13-.61.14-.18.27-.7.88-.85 1.06-.16.18-.31.2-.58.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.33-1.59-1.49-1.86-.15-.27-.02-.42.12-.55.12-.12.27-.31.41-.47.14-.15.18-.27.27-.45.09-.18.05-.34-.02-.47-.07-.14-.6-1.47-.83-2.01-.22-.53-.44-.46-.61-.47l-.69-.02Z" fill="currentColor"></path></svg>
+  </a>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+  </button>
+
+  <div class="modal-backdrop" id="committeeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close committee brief">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+      </button>
+      <p class="eyebrow" id="modalCouncil"></p>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-topic" id="modalTopic"></p>
+      <div class="modal-meta">
+        <span id="modalLanguage"></span>
+        <span>Official Committee</span>
+      </div>
+      <p id="modalBrief"></p>
+      <div class="modal-actions">
+        <button class="button-secondary" type="button" data-close-modal>Close</button>
+        <button class="button-primary" type="button" id="modalApply">
+          <span>Apply for This Committee</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
